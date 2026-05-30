@@ -1,0 +1,382 @@
+Pattern 1: Square Star Pattern
+import java.util.Scanner;
+
+public class Pattern01_SquareStar {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for(int i = 1; i <= n; i++) {
+            for(int j = 1; j <= n; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+Pattern 2: Hollow Square
+import java.util.Scanner;
+
+public class Pattern02_HollowSquare {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for(int i = 1; i <= n; i++) {
+            for(int j = 1; j <= n; j++) {
+                if(i == 1 || i == n || j == 1 || j == n)
+                    System.out.print("* ");
+                else
+                    System.out.print("  ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+
+Pattern 3: Square Increasing Numbers
+import java.util.Scanner;
+
+public class Pattern03_SquareIncreasingNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for(int i = 1; i <= n; i++) {
+            for(int j = 1; j <= n; j++) {
+                System.out.print(j + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 4: Square Decreasing Numbers
+import java.util.Scanner;
+
+public class Pattern04_SquareDecreasingNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for(int i = 1; i <= n; i++) {
+            for(int j = n; j >= 1; j--) {
+                System.out.print(j + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 5: Square Odd Numbers
+import java.util.Scanner;
+
+public class Pattern05_SquareOddNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for(int i = 1; i <= n; i++) {
+            int odd = 1;
+            for(int j = 1; j <= n; j++) {
+                System.out.print(odd + " ");
+                odd += 2;
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 6: Square Even Numbers
+import java.util.Scanner;
+
+public class Pattern06_SquareEvenNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for(int i = 1; i <= n; i++) {
+            int even = 2;
+            for(int j = 1; j <= n; j++) {
+                System.out.print(even + " ");
+                even += 2;
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 7: Square Binary Pattern
+import java.util.Scanner;
+
+public class Pattern07_SquareBinary {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for(int i = 1; i <= n; i++) {
+            for(int j = 1; j <= n; j++) {
+                System.out.print((j % 2) + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 8: Square Alphabet Pattern
+import java.util.Scanner;
+
+public class Pattern08_SquareAlphabet {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for(int i = 1; i <= n; i++) {
+            char ch = 'A';
+            for(int j = 1; j <= n; j++) {
+                System.out.print(ch + " ");
+                ch++;
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 9: Square Alternating Stars and Numbers
+import java.util.Scanner;
+
+public class Pattern09_StarNumber {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for(int i = 1; i <= n; i++) {
+            for(int j = 1; j <= n; j++) {
+                if(j % 2 == 0)
+                    System.out.print(j + " ");
+                else
+                    System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 10: Square Border Stars
+import java.util.Scanner;
+
+public class Pattern10_SquareBorderStars {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for(int i = 1; i <= n; i++) {
+            for(int j = 1; j <= n; j++) {
+                if(i == 1 || i == n || j == 1 || j == n)
+                    System.out.print("* ");
+                else
+                    System.out.print("  ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 11: Rectangle Star Pattern
+import java.util.Scanner;
+
+public class Pattern11_RectangleStar {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int rows = sc.nextInt();
+        int cols = sc.nextInt();
+
+        for(int i=1;i<=rows;i++) {
+            for(int j=1;j<=cols;j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 12: Hollow Rectangle
+import java.util.Scanner;
+
+public class Pattern12_HollowRectangle {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int rows = sc.nextInt();
+        int cols = sc.nextInt();
+
+        for(int i=1;i<=rows;i++) {
+            for(int j=1;j<=cols;j++) {
+                if(i==1 || i==rows || j==1 || j==cols)
+                    System.out.print("* ");
+                else
+                    System.out.print("  ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 13: Rectangle Increasing Numbers
+import java.util.Scanner;
+
+public class Pattern13_RectangleIncreasingNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int rows = sc.nextInt();
+        int cols = sc.nextInt();
+
+        for(int i=1;i<=rows;i++) {
+            for(int j=1;j<=cols;j++) {
+                System.out.print(j + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 14: Rectangle Decreasing Numbers
+import java.util.Scanner;
+
+public class Pattern14_RectangleDecreasingNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int rows = sc.nextInt();
+        int cols = sc.nextInt();
+
+        for(int i=1;i<=rows;i++) {
+            for(int j=cols;j>=1;j--) {
+                System.out.print(j + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 15: Rectangle Odd Numbers
+import java.util.Scanner;
+
+public class Pattern15_RectangleOddNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int rows = sc.nextInt();
+        int cols = sc.nextInt();
+
+        for(int i=1;i<=rows;i++) {
+            int odd = 1;
+            for(int j=1;j<=cols;j++) {
+                System.out.print(odd + " ");
+                odd += 2;
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 16: Rectangle Even Numbers
+import java.util.Scanner;
+
+public class Pattern16_RectangleEvenNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int rows = sc.nextInt();
+        int cols = sc.nextInt();
+
+        for(int i=1;i<=rows;i++) {
+            int even = 2;
+            for(int j=1;j<=cols;j++) {
+                System.out.print(even + " ");
+                even += 2;
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 17: Rectangle Binary Pattern
+import java.util.Scanner;
+
+public class Pattern17_RectangleBinary {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int rows = sc.nextInt();
+        int cols = sc.nextInt();
+
+        for(int i=1;i<=rows;i++) {
+            for(int j=1;j<=cols;j++) {
+                System.out.print(j%2 + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 18: Rectangle Alphabet Pattern
+import java.util.Scanner;
+
+public class Pattern18_RectangleAlphabet {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int rows = sc.nextInt();
+        int cols = sc.nextInt();
+
+        for(int i=1;i<=rows;i++) {
+            char ch='A';
+            for(int j=1;j<=cols;j++) {
+                System.out.print(ch + " ");
+                ch++;
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 19: Rectangle Border Numbers
+import java.util.Scanner;
+
+public class Pattern19_RectangleBorderNumbers {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int rows = sc.nextInt();
+        int cols = sc.nextInt();
+
+        for(int i=1;i<=rows;i++) {
+            for(int j=1;j<=cols;j++) {
+                if(i==1 || i==rows || j==1 || j==cols)
+                    System.out.print("1 ");
+                else
+                    System.out.print("  ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+Pattern 20: Rectangle Alternating Symbols
+import java.util.Scanner;
+
+public class Pattern20_RectangleAlternatingSymbols {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int rows = sc.nextInt();
+        int cols = sc.nextInt();
+
+        for(int i=1;i<=rows;i++) {
+            for(int j=1;j<=cols;j++) {
+                if((i+j)%2==0)
+                    System.out.print("* ");
+                else
+                    System.out.print("# ");
+            }
+            System.out.println();
+        }
+    }
+}
+
